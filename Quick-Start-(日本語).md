@@ -9,6 +9,8 @@ FangAutoTileを使うと、Unity標準のタイルマップシステムにおい
 
 必要なタイル画像は全部で5パターンで、それらを縦に並べます。アニメーションさせる場合はフレーム数だけ横に素材を並べます。
 
+![アセットの例](https://github.com/ruccho/FangAutoTile/wiki/images/terrainbase_ani_4.png)
+
 したがって最終的な画像サイズは
 
 - 縦: タイルサイズ x 5
