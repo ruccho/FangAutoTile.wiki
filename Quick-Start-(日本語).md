@@ -1,4 +1,5 @@
 # Quick Start
+![](https://pbs.twimg.com/media/DrphACUUcAIn00J.jpg)
 ## About
 FangAutoTileを使うと、Unity標準のタイルマップシステムにおいて、オートタイル（隣接タイルの自動接続）機能をより簡単に利用できます。
 ここで使用できる素材の形式は、WOLF RPGエディター(ウディタ)で利用できるオートタイル素材形式と同等のものであり、完全に互換性があります。Webで公開されているウディタ用のオートタイル素材を使用することも可能です。（ウディタ以外のソフトでの素材利用の許諾については各自で確認してください)
@@ -9,7 +10,8 @@ FangAutoTileを使うと、Unity標準のタイルマップシステムにおい
 
 必要なタイル画像は全部で5パターンで、それらを縦に並べます。アニメーションさせる場合はフレーム数だけ横に素材を並べます。
 
-![アセットの例](https://github.com/ruccho/FangAutoTile/wiki/images/terrainbase_ani_4.png)
+![アセットの例](https://github.com/ruccho/FangAutoTile/wiki/images/terrainbase_ani_4.png) →
+![アセットの例](https://github.com/ruccho/FangAutoTile/wiki/images/terrainbase_ani_4.gif)
 
 したがって最終的な画像サイズは
 
@@ -20,6 +22,7 @@ FangAutoTileを使うと、Unity標準のタイルマップシステムにおい
 となります。なおタイルサイズは偶数である必要があるので注意してください。
 
 ## 2.インポートとセットアップ
+![](https://pbs.twimg.com/media/DrphACDU0AAyvfJ.jpg)
 - 出来上がったオートタイル素材をUnityにインポートします。
 
     + Import Settingsでは、Advanced > Read/Write Enabled にチェックを入れます。
